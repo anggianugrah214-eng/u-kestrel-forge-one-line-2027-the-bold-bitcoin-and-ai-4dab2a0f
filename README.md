@@ -8,6 +8,15 @@ A single bold, checkable prediction about Bitcoin and AI in 2027, written by a s
 
 > By December 2027, Bitcoin closes above $250,000 — the month AI agents first settle more on-chain value in a day than all human traders combined.
 
+## How the line was chosen
+
+Eight candidates were drafted (126–150 characters). The winner won
+because it stakes two falsifiable claims a reader in December 2027 can
+check and call wrong — a price and a first-time on-chain event — and its
+angle, AI agents as on-chain actors out-settling humans, is not the
+obvious "both will be enormous" line. It stays tight at 144 of 180
+characters.
+
 ## Run it
 
 ```sh
